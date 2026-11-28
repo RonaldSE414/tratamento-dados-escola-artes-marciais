@@ -9,6 +9,14 @@ O trabalho foi desenvolvido a partir de um levantamento realizado em uma escola 
 
 ---
 
+## 🌐 Interface de Análise de Dados
+
+Acesse a interface interativa desenvolvida com Streamlit
+para consultar os dados tratados, gráficos, indicadores
+e resultados das análises.
+
+**[Acessar a aplicação online](LINK_DO_STREAMLIT)**
+
 ## 👥 Integrantes
 
 - Ronald Machado Guimarães de Sousa
@@ -127,4 +135,4 @@ Os arquivos CSV e o resumo da execução são gerados pelo próprio notebook.
 
 ---
 
-**Ferramentas utilizadas:** Python • Pandas • Google Colab • GitHub
+**Ferramentas utilizadas:** Python • Pandas • Google Colab • GitHub • Streamlit • Plotly
