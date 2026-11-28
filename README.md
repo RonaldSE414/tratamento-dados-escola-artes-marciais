@@ -15,7 +15,7 @@ Acesse a interface interativa desenvolvida com Streamlit
 para consultar os dados tratados, gráficos, indicadores
 e resultados das análises.
 
-**[Acessar a aplicação online](LINK_DO_STREAMLIT)**
+**[Acessar a aplicação online](https://tratamento-dados-escola-artes-marciais-a42xuuqf7uthywcn8ccar6.streamlit.app/)**
 
 ## 👥 Integrantes
 
