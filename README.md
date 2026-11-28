@@ -52,6 +52,12 @@ tratamento-dados-escola-artes-marciais/
 │   ├── baixa_manual_exemplo.csv
 │   └── resumo_final.txt
 │
+├── Interface/
+│   ├── .streamlit/
+│   │   └── config.toml
+│   ├── app.py
+│   └── requirements.txt
+│
 ├── Base_Escola.csv
 ├── ANALISE_FINAL.md
 ├── DICIONARIO_DADOS.md
@@ -76,6 +82,7 @@ tratamento-dados-escola-artes-marciais/
 | `graduacoes_final.csv` | Indicadores para avaliação de graduação |
 | `baixa_manual_exemplo.csv` | Demonstração de confirmação manual de pagamento |
 | `resumo_final.txt` | Resumo dos resultados do processamento |
+| `Interface/` | Interface interativa de análise e visualização de dados desenvolvida com Streamlit e Plotly |
 
 Os arquivos da entrega parcial estão na pasta `entrega-parcial/`, enquanto os da versão final estão organizados em `entrega-final/`.
 
