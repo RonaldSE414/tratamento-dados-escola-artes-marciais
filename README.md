@@ -118,9 +118,11 @@ Os resultados foram obtidos com dados fictícios. A multa de 2% e a frequência 
 
 A base `Base_Escola.csv` foi criada com auxílio de inteligência artificial, conforme a proposta apresentada à professora, para permitir os testes do algoritmo.
 
-**Prompt utilizado:**
+**Resumo do prompt utilizado:**
 
 > Gerar uma base fictícia em CSV para uma escola de artes marciais, com 1.000 a 2.000 registros de alunos. Incluir identificação, nome, modalidade, turma, faixa, mensalidade, vencimento, pagamento e frequência. Variar os valores e inserir alguns campos vazios, repetições e com inconsistências.
+
+**Observação:** *O texto acima não é exatamente o prompt utilizado, mas resume as instruções que foram passadas à IA para gerar a base de dados.*
 
 ## 📚 Documentação
 
